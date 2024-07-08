@@ -1,0 +1,1 @@
+Welcome to the tauri_react_vite_ts_script_antd_i18next_tokio_styled_v1 wiki!
