@@ -14,15 +14,22 @@
    
       Windows: `.\deb_iu.ps1`
 # 4. Run and debug using [[Visual Studio Code](https://code.visualstudio.com)]
-   
-   ## a) Open the folder of the application
+   ## a) Install the following plugins to Visual Studio Code
+
+* [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
+* [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+* [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode)
+
+## b) Open the folder of the application
 
    ![image](https://github.com/VPKSoftOrg/tauri_react_vite_ts_script_antd_i18next_tokio_styled_v1/assets/40712699/e0f1fc86-17b9-4330-aba5-ff0391dee8b6)
 
    
    ![image](https://github.com/VPKSoftOrg/tauri_react_vite_ts_script_antd_i18next_tokio_styled_v1/assets/40712699/c3d8875d-2d98-4125-8846-dc31452b36cf)
    
-   ## b) Debug the Tauri application
+   ## c) Debug the Tauri application
    
    ![image](https://github.com/VPKSoftOrg/tauri_react_vite_ts_script_antd_i18next_tokio_styled_v1/assets/40712699/1f7d7162-f8f4-4f2f-a6d3-1d700e6312c6)
 
